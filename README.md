@@ -60,7 +60,7 @@ opensource-demo_autotest/
 ## Установка
 
 ```bash
-git clone <ссылка на репозиторий>
+git clone https://github.com/Siarhei3/orangehrm-autotests.git
 cd opensource-demo_autotest
 
 python -m venv .venv
